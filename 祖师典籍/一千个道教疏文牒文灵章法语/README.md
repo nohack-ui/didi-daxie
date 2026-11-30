@@ -53,10 +53,10 @@ doc 与 docx 两种格式，原件合计 345 MB，打开就能改。
 
 嫌一个个翻麻烦，整包带走：
 
-- 夸克网盘：https://pan.quark.cn/s/9a476d43f97e
-- 提取码：**KynH**
+- 夸克网盘：https://pan.quark.cn/s/3df4fbdc40a8
+- 提取码：**y8nc**
 - 解压密码：**daofa**
-- 共 1046 个文件，压缩包 245 MB
+- 共 1046 个文件，压缩包 206 MB（RAR）
 
 ## 最后一句
 
