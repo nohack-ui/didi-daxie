@@ -1,6 +1,6 @@
 # AI 奇门断卦专家「玄枢子」V3.73开源正式版 （编号125）
 
-> 原文照录，未作改写；整段红字转为引用块，句内重点保留粗体。本库不承诺效果、不收费。
+> 原文照录，未作改写。本库不承诺效果、不收费。
 
 ---
 
@@ -51,7 +51,9 @@ https://www.workbuddy.cn/work/launch/?sharecode=WI8s9TW68OavIouc8iEczspnGmWfpfV5
 
 ## 三、老油条专属安装
 
-**@赵挑琼** 同志曰：相比Workbuddy，更推荐大家**使用Zcode接入DeepSeek Flash使用=最佳效果**。Workbuddy是给AI小白开箱即用的。而当时用Zcode的训练结果（准确率等等指标）就比Workbuddy好看，这得益于Zcode优秀的底座能力≈专武。**→点我下载「玄枢子」v3.73开源专家包（Zcode专版）←**
+**@赵挑琼** 同志曰：相比Workbuddy，更推荐大家**使用Zcode接入DeepSeek Flash使用=最佳效果**。Workbuddy是给AI小白开箱即用的。而当时用Zcode的训练结果（准确率等等指标）就比Workbuddy好看，这得益于Zcode优秀的底座能力≈专武。**[→点我下载「玄枢子」v3.73开源专家包（Zcode专版）←](https://pan.quark.cn/s/dd6ebc9f6b02)**
+
+> 夸克网盘，提取码 **e6Cn**。文件名：`Zcode-qimen-expert-marketplace-3.7.3.zip`（3.2 MB）。
 
 如图既是：
 
